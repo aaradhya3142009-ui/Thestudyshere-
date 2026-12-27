@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudySphere ♡ | Your Little Study Corner</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#fff9fd;
+ color:#51445f;
+}
+header{
+ background:#f1e5fa;
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+}
+.logo{font-size:25px;font-weight:bold;color:#8967a8}
+nav a{
+ color:#685478;text-decoration:none;
+ margin:8px;font-size:14px;
+}
+.hero{
+ text-align:center;padding:75px 18px;
+ background:linear-gradient(135deg,#fce8f3,#eee5ff,#fff);
+}
+.hero h1{font-size:42px;color:#906cae;margin:10px}
+.hero p{font-size:17px;line-height:1.7}
+.btn{
+ display:inline-block;background:#a987c4;
+ color:white;padding:13px 24px;
+ border-radius:25px;text-decoration:none;
+ margin-top:15px;
+}
+section{padding:45px 7%;text-align:center}
+h2{color:#906cae;font-size:27px}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:18px;margin-top:25px;
+}
+.card{
+ background:white;padding:25px 18px;
+ border-radius:18px;
+ border:1px solid #f0e3f4;
+ box-shadow:0 5px 16px #b99bc522;
+}
+.card h3{color:#986fb2}
+.card p{line-height:1.6;font-size:14px}
+.card a{color:#916bb0;font-weight:bold;text-decoration:none}
+.quote{
+ background:#f5eafb;border-radius:20px;
+ padding:35px 15px;line-height:1.8;
+}
+footer{
+ background:#eee3f6;text-align:center;
+ padding:25px;font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">StudySphere ♡</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#explore">Explore</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>Welcome to StudySphere ♡</h1>
+ <p>Your little study corner.<br>
+ Organise your goals, find inspiration and make every study day count.</p>
+ <a class="btn" href="#explore">Explore your space ✨</a>
+</div>
+
+<section id="explore">
+ <h2>Explore StudySphere 🌷</h2>
+ <p>A little space for every part of your student life.</p>
+ <div class="cards">
+  <div class="card">
+   <h3>♡ Study Planners</h3>
+   <p>Plan your day, organise your week and keep track of your goals.</p>
+   <a href="#contact">Explore planners →</a>
+  </div>
+  <div class="card">
+   <h3>♡ Notes Library</h3>
+   <p>Find clear, simple notes to support your learning.</p>
+   <a href="#contact">Explore notes →</a>
+  </div>
+  <div class="card">
+   <h3>♡ Formula Hub</h3>
+   <p>Keep important formulas and revision points together.</p>
+   <a href="#contact">Explore formulas →</a>
+  </div>
+  <div class="card">
+   <h3>♡ Productivity Corner</h3>
+   <p>Discover study routines, focus tips and motivation.</p>
+   <a href="#contact">Explore tips →</a>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="quote">
+  <h2>A little reminder ♡</h2>
+  You don't have to do everything at once.<br>
+  Take one step, learn one thing and keep going.
+ </div>
+</section>
+
+<section id="contact">
+ <h2>Stay connected 🌸</h2>
+ <p>Find more study inspiration on Pinterest.</p>
+ <a class="btn" href="https://www.pinterest.com/" target="_blank">
+  Visit Pinterest
+ </a>
+</section>
+
+<footer>
+ Made with ♡ for every student.<br>
+ © 2026 StudySphere
+</footer>
+
+</body>
+</html>
